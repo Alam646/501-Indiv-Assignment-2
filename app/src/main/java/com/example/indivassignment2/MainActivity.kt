@@ -30,21 +30,17 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             IndivAssignment2Theme {
-                // WIP
                 Surface(
                     modifier = Modifier.fillMaxSize(),
-                    // Optional: you can set a background for the whole surface from the theme
                     color = MaterialTheme.colorScheme.background
                 ) {
-                    // Let's use a Column to make it easy to add more cards later
-                    // and to center the content on the screen.
+                    // added column to add more cards and to center the content on screen
                     Column(
                         modifier = Modifier.fillMaxSize(), // Column takes up the whole screen
-                        horizontalAlignment = Alignment.CenterHorizontally, // Center children horizontally
-                        verticalArrangement = Arrangement.Center // Center children vertically
+                        horizontalAlignment = Alignment.CenterHorizontally, // Center content horizontally
+                        verticalArrangement = Arrangement.Center // Center content vertically
                     ) {
-                        // NOW we call your ColorCard!
-                        ColorCard(color = Color.Magenta, label = "Magenta Card")
+                        ColorCard(color = Color.Magenta, label = "Magenta Card") //colorcard gets called
                     }
                 }
             }
